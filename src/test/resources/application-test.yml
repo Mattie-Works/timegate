@@ -1,0 +1,3 @@
+time-gate:
+  race-condition-maximum-size: 1000
+  race-condition-expire-after-access: PT10M
